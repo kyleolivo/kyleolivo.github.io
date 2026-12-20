@@ -77,5 +77,13 @@ svg { width: 19px; height: 19px; }
   main { padding-inline: 16px; }
   p { max-width: 36ch; }
   a, button { padding: 0 16px; font-size: 15px; gap: 8px; }
-  .contacts { gap: 8px; }
+  .contacts {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 340px;
+    margin-inline: auto;
+    gap: 10px;
+  }
+  .contacts > :first-child, noscript { grid-column: 1 / -1; }
+  .contacts a { padding-inline: 8px; }
 }
