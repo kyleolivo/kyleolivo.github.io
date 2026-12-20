@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="300" viewBox="0 0 1440 300" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#e1e9dc"/><stop offset="1" stop-color="#a1c6c4"/>
+    </linearGradient>
+    <g id="tower" fill="#c56343">
+      <path d="M-8 0h5v172h-7zm11 0h5l2 172H3z"/>
+      <path d="M-6 8H6m-12 27H6m-12 28H6m-12 28H6m-12 25H6m-12 27H6" stroke="#c56343" stroke-width="6"/>
+      <path d="M-13 170h26v5h-26z"/>
+    </g>
+    <pattern id="wires" width="13" height="150" patternUnits="userSpaceOnUse"><path d="M0 0v150" stroke="#b96a4b" stroke-width="1.6"/></pattern>
+  </defs>
+  <circle cx="1112" cy="123" r="70" fill="#f6b379"/>
+  <path fill="#e8e5d4" d="M0 130Q140 78 205 97T408 135Q475 112 522 132T650 148Q751 135 800 147C859 148 934 86 986 104S1104 165 1222 98L1440 50V200H0Z"/>
+  <path fill="#c5d6ca" d="M0 89Q147 100 278 154C366 129 415 140 512 158S693 157 747 163C849 181 906 130 958 136S1042 155 1122 136Q1245 86 1440 90V215H0Z"/>
+  <path fill="#93b4ac" d="M0 139L190 121Q295 130 420 169L570 181Q645 139 720 150L929 181Q1000 158 1062 161T1215 125L1440 114V208H0Z"/>
+  <path fill="url(#water)" d="M0 181h1440v119H0z"/>
+  <path stroke="#fff8e6" opacity=".85" stroke-width="2" d="M540 204h115m-34 23h168m-279 31h183m156-46h107m-34-17h-71m-94 81h176m-199-32h91m-451-47h93"/>
+  <path fill="url(#wires)" stroke="#c56343" stroke-width="2" d="M-5 110Q106 105 190 14Q347 208 504 62Q563 129 715 155L-5 129Z"/>
+  <use href="#tower" x="190" y="10"/>
+  <use href="#tower" transform="translate(504 59) scale(.73)"/>
+  <path fill="#a84c35" d="M0 125L720 154v4L0 134z"/>
+  <path fill="#608e86" d="M1440 39Q1360 47 1301 83C1234 112 1221 89 1142 137S993 168 945 189L1440 203Z"/>
+  <path fill="#3d706d" d="M0 97Q86 105 170 153C239 171 248 197 349 209L0 231ZM1440 110C1359 122 1319 153 1267 152S1156 201 1037 213L1440 240Z"/>
+  <path fill="#244d50" d="M0 159C111 171 167 224 248 227S386 269 510 300H0ZM1440 142C1338 161 1325 207 1235 217S1111 257 977 300H1440Z"/>
+  <path fill="none" stroke="#456162" stroke-linecap="round" stroke-width="2.5" d="M835 85q9-1 15 6 4-9 14-11m22-23q6 0 10 4 4-6 10-7m-5 39q6 0 10 4 3-6 9-7"/>
+</svg>
